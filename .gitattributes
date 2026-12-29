@@ -1,0 +1,2 @@
+# Notebooks keep their outputs, so do not let them dominate the language statistics
+*.ipynb linguist-documentation

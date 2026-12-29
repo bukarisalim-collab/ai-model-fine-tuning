@@ -1,11 +1,8 @@
 /.venv
-/Bukari_assignment1.zip
-/Exercise1
-/Exercise2
-/Exercise3
-/Exercise4
 __pycache__/
 *.pt
 *.parquet
-Final_project/outputs/rank_runs/
-Final_project/outputs/train_log*.txt
+03-llama-lora-instruction-tuning/outputs/rank_runs/
+03-llama-lora-instruction-tuning/outputs/train_log*.txt
+01-stable-diffusion-lora/results/samples/
+01-stable-diffusion-lora/evaluation/
