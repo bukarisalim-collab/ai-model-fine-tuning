@@ -3,7 +3,7 @@
 Three end-to-end fine-tuning projects in PyTorch and Hugging Face: an image model, a text classifier and an
 instruction-following LLM. Each one goes from data loading to training on a GPU to evaluation, and each asks a
 concrete question, such as how small a LoRA adapter can be before quality drops, or which decoding strategy works
-best on unfamiliar instructions.
+best on unfamiliar instructions. I built them in autumn 2026 as part of an AI course at the University of Agder (UiA).
 
 | Project | Model and data | Method | Main result |
 |---|---|---|---|
